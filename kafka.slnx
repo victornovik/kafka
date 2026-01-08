@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+    <File Path="readme.md" />
+  </Folder>
+  <Project Path="OrderApi/OrderApi.csproj" />
+  <Project Path="ProductApi/ProductApi.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
